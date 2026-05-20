@@ -1,0 +1,48 @@
+.btn {
+  border: none;
+border-radius: var(--radius-md);  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Variants */
+
+.btn-primary {
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+.btn-secondary {
+  background: #e5e7eb;
+  color: black;
+}
+
+.btn-danger {
+  background: var(--color-danger);
+}
+
+/* Sizes */
+
+.btn-sm {
+  padding: 8px 12px;
+  font-size: 12px;
+}
+
+.btn-md {
+  padding: 12px 18px;
+  font-size: 14px;
+}
+
+.btn-lg {
+  padding: 16px 24px;
+  font-size: 16px;
+}

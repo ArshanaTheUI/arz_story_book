@@ -1,0 +1,15 @@
+:root {
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+
+  --color-secondary: #e5e7eb;
+  --color-danger: #dc2626;
+
+  --color-white: #ffffff;
+  --color-black: #111827;
+
+  --radius-md: 8px;
+
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+}
