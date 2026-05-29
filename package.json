@@ -6,7 +6,8 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "build-storybook": "storybook build",
+    "generate:components": "node scripts/generate_components.js"
   },
   "keywords": [],
   "author": "",
@@ -30,6 +31,7 @@
     "vitest": "^4.1.7",
     "playwright": "^1.60.0",
     "@vitest/browser-playwright": "^4.1.7",
-    "@vitest/coverage-v8": "^4.1.7"
+    "@vitest/coverage-v8": "^4.1.7",
+    "@storybook/addon-mcp": "^0.6.0"
   }
 }
